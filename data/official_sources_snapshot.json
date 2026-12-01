@@ -1,10 +1,18 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T22:09:32.824510+00:00",
+  "updated_at": "2026-12-01T05:46:36.604898+00:00",
   "sec": {
     "status": "ok",
     "filings": {
       "NXE": [
+        {
+          "symbol": "NXE",
+          "form": "6-K",
+          "date": "2026-11-30",
+          "accession": "0001062993-26-006317",
+          "title": "NXE • Form 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1698535/000106299326006317/form6k.htm"
+        },
         {
           "symbol": "NXE",
           "form": "6-K",
@@ -60,14 +68,6 @@
           "accession": "0001062993-26-004014",
           "title": "NXE • Form 6-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1698535/000106299326004014/form6k.htm"
-        },
-        {
-          "symbol": "NXE",
-          "form": "6-K",
-          "date": "2026-08-04",
-          "accession": "0001062993-26-003991",
-          "title": "NXE • Form 6-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1698535/000106299326003991/form6k.htm"
         }
       ],
       "IONQ": [
