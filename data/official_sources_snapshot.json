@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T17:17:40.489890+00:00",
+  "updated_at": "2026-12-04T22:30:08.113761+00:00",
   "sec": {
     "status": "ok",
     "filings": {
@@ -667,6 +667,22 @@
       "IGC": [
         {
           "symbol": "IGC",
+          "form": "8-K",
+          "date": "2026-12-04",
+          "accession": "0001185185-26-005796",
+          "title": "IGC • Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526005796/igc8k120326.htm"
+        },
+        {
+          "symbol": "IGC",
+          "form": "8-K",
+          "date": "2026-12-03",
+          "accession": "0001185185-26-005766",
+          "title": "IGC • Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526005766/igc8k120326.htm"
+        },
+        {
+          "symbol": "IGC",
           "form": "10-Q",
           "date": "2026-11-06",
           "accession": "0001185185-26-005237",
@@ -712,22 +728,6 @@
           "accession": "0001185185-26-001885",
           "title": "IGC • Form 10-Q",
           "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526001885/igc10q033126.htm"
-        },
-        {
-          "symbol": "IGC",
-          "form": "8-K",
-          "date": "2026-04-20",
-          "accession": "0001185185-26-001437",
-          "title": "IGC • Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526001437/igc8k200426.htm"
-        },
-        {
-          "symbol": "IGC",
-          "form": "8-K",
-          "date": "2026-03-30",
-          "accession": "0001185185-26-001146",
-          "title": "IGC • Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526001146/igc8k033026.htm"
         }
       ],
       "SERV": [
