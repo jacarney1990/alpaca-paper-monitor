@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T07:36:49.175878+00:00",
+  "updated_at": "2026-12-12T07:43:16.428878+00:00",
   "sec": {
     "status": "ok",
     "filings": {
@@ -535,6 +535,14 @@
       "SLDP": [
         {
           "symbol": "SLDP",
+          "form": "8-K",
+          "date": "2026-12-11",
+          "accession": "0001104659-26-136584",
+          "title": "SLDP • Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1844862/000110465926136584/tm2631761d1_8k.htm"
+        },
+        {
+          "symbol": "SLDP",
           "form": "10-Q",
           "date": "2026-11-04",
           "accession": "0001104659-26-122310",
@@ -588,14 +596,6 @@
           "accession": "0001104659-26-073457",
           "title": "SLDP • Form 8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1844862/000110465926073457/tm2617566d1_8k.htm"
-        },
-        {
-          "symbol": "SLDP",
-          "form": "8-K",
-          "date": "2026-05-21",
-          "accession": "0001104659-26-065141",
-          "title": "SLDP • Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1844862/000110465926065141/tm2615247d1_8k.htm"
         }
       ],
       "TLRY": [
@@ -806,10 +806,6 @@
     "series": {
       "UNRATE": [
         {
-          "date": "2026-03-01",
-          "value": "4.3"
-        },
-        {
           "date": "2026-04-01",
           "value": "4.3"
         },
@@ -836,13 +832,13 @@
         {
           "date": "2026-10-01",
           "value": "4.1"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "4.0"
         }
       ],
       "FEDFUNDS": [
-        {
-          "date": "2026-03-01",
-          "value": "3.64"
-        },
         {
           "date": "2026-04-01",
           "value": "3.64"
@@ -870,13 +866,13 @@
         {
           "date": "2026-10-01",
           "value": "3.88"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "3.88"
         }
       ],
       "CPIAUCSL": [
-        {
-          "date": "2026-03-01",
-          "value": "330.293"
-        },
         {
           "date": "2026-04-01",
           "value": "332.407"
@@ -904,40 +900,44 @@
         {
           "date": "2026-10-01",
           "value": "337.476"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "337.196"
         }
       ],
       "DGS10": [
         {
-          "date": "2026-11-16",
-          "value": "5.12"
+          "date": "2026-12-01",
+          "value": "5.06"
         },
         {
-          "date": "2026-11-17",
-          "value": "5.10"
-        },
-        {
-          "date": "2026-11-18",
+          "date": "2026-12-02",
           "value": "5.07"
         },
         {
-          "date": "2026-11-19",
-          "value": "5.04"
+          "date": "2026-12-03",
+          "value": "5.08"
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-12-04",
+          "value": "5.01"
+        },
+        {
+          "date": "2026-12-07",
+          "value": "5.01"
+        },
+        {
+          "date": "2026-12-08",
+          "value": "5.01"
+        },
+        {
+          "date": "2026-12-09",
           "value": "4.92"
         },
         {
-          "date": "2026-11-23",
-          "value": "4.92"
-        },
-        {
-          "date": "2026-11-24",
-          "value": "4.91"
-        },
-        {
-          "date": "2026-11-25",
-          "value": "4.85"
+          "date": "2026-12-10",
+          "value": "4.93"
         }
       ],
       "GDP": [
@@ -976,10 +976,6 @@
       ],
       "PAYEMS": [
         {
-          "date": "2026-03-01",
-          "value": "158650"
-        },
-        {
           "date": "2026-04-01",
           "value": "158798"
         },
@@ -1001,11 +997,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": "159128"
+          "value": "159071"
         },
         {
           "date": "2026-10-01",
-          "value": "159293"
+          "value": "159215"
+        },
+        {
+          "date": "2026-11-01",
+          "value": "159209"
         }
       ],
       "PCEPI": [
@@ -1079,8 +1079,7 @@
     },
     "failed": [],
     "method": "Public FRED graph CSV",
-    "stale": true,
-    "latest_refresh_status": "source_unavailable"
+    "stale": false
   },
   "read_only": true,
   "model_inference_calls": 0,
