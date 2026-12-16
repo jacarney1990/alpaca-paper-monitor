@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T12:00:02.013569+00:00",
+  "updated_at": "2026-12-16T07:23:20.924404+00:00",
   "sec": {
     "status": "ok",
     "filings": {
@@ -337,6 +337,14 @@
       "RKLB": [
         {
           "symbol": "RKLB",
+          "form": "8-K",
+          "date": "2026-12-15",
+          "accession": "0001753926-26-002424",
+          "title": "RKLB • Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm"
+        },
+        {
+          "symbol": "RKLB",
           "form": "10-Q",
           "date": "2026-11-09",
           "accession": "0001819994-26-000074",
@@ -381,7 +389,7 @@
           "date": "2026-08-13",
           "accession": "0001753926-26-001459",
           "title": "RKLB • Form 424B5",
-          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001459/g085845_424b5.htm"
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001459/g085845_ex107.htm"
         },
         {
           "symbol": "RKLB",
@@ -390,14 +398,6 @@
           "accession": "0001753926-26-001454",
           "title": "RKLB • Form 8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001454/g085841_8k.htm"
-        },
-        {
-          "symbol": "RKLB",
-          "form": "10-Q",
-          "date": "2026-08-10",
-          "accession": "0001819994-26-000062",
-          "title": "RKLB • Form 10-Q",
-          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000062/rklb-20260630.htm"
         }
       ],
       "CRSP": [
@@ -668,6 +668,14 @@
         {
           "symbol": "IGC",
           "form": "8-K",
+          "date": "2026-12-15",
+          "accession": "0001185185-26-006052",
+          "title": "IGC • Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006052/igc8k121526.htm"
+        },
+        {
+          "symbol": "IGC",
+          "form": "8-K",
           "date": "2026-12-04",
           "accession": "0001185185-26-005796",
           "title": "IGC • Form 8-K",
@@ -720,14 +728,6 @@
           "accession": "0001185185-26-002410",
           "title": "IGC • Form 8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526002410/igc8k060826.htm"
-        },
-        {
-          "symbol": "IGC",
-          "form": "10-Q",
-          "date": "2026-05-15",
-          "accession": "0001185185-26-001885",
-          "title": "IGC • Form 10-Q",
-          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526001885/igc10q033126.htm"
         }
       ],
       "SERV": [
@@ -908,10 +908,6 @@
       ],
       "DGS10": [
         {
-          "date": "2026-12-02",
-          "value": "5.07"
-        },
-        {
           "date": "2026-12-03",
           "value": "5.08"
         },
@@ -938,6 +934,10 @@
         {
           "date": "2026-12-11",
           "value": "4.88"
+        },
+        {
+          "date": "2026-12-14",
+          "value": "4.86"
         }
       ],
       "GDP": [
