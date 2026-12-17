@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T22:37:53.804299+00:00",
+  "updated_at": "2026-12-17T19:44:28.276252+00:00",
   "sec": {
     "status": "ok",
     "filings": {
@@ -338,6 +338,14 @@
         {
           "symbol": "RKLB",
           "form": "8-K",
+          "date": "2026-12-17",
+          "accession": "0001753926-26-002444",
+          "title": "RKLB • Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm"
+        },
+        {
+          "symbol": "RKLB",
+          "form": "8-K",
           "date": "2026-12-15",
           "accession": "0001753926-26-002424",
           "title": "RKLB • Form 8-K",
@@ -390,14 +398,6 @@
           "accession": "0001753926-26-001459",
           "title": "RKLB • Form 424B5",
           "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001459/g085845_ex107.htm"
-        },
-        {
-          "symbol": "RKLB",
-          "form": "8-K",
-          "date": "2026-08-13",
-          "accession": "0001753926-26-001454",
-          "title": "RKLB • Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001454/g085841_8k.htm"
         }
       ],
       "CRSP": [
