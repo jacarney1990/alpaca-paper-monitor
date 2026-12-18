@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T19:44:28.276252+00:00",
+  "updated_at": "2026-12-18T19:45:09.856204+00:00",
   "sec": {
     "status": "ok",
     "filings": {
@@ -206,6 +206,14 @@
         {
           "symbol": "ASTS",
           "form": "8-K",
+          "date": "2026-12-18",
+          "accession": "0001493152-26-057290",
+          "title": "ASTS • Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/form8-k.htm"
+        },
+        {
+          "symbol": "ASTS",
+          "form": "8-K",
           "date": "2026-11-18",
           "accession": "0001493152-26-053080",
           "title": "ASTS • Form 8-K",
@@ -258,14 +266,6 @@
           "accession": "0001193125-26-453758",
           "title": "ASTS • Form 8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453758/asts-20261109.htm"
-        },
-        {
-          "symbol": "ASTS",
-          "form": "8-K",
-          "date": "2026-11-06",
-          "accession": "0001493152-26-050513",
-          "title": "ASTS • Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226050513/form8-k.htm"
         }
       ],
       "VRT": [
@@ -397,7 +397,7 @@
           "date": "2026-08-13",
           "accession": "0001753926-26-001459",
           "title": "RKLB • Form 424B5",
-          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001459/g085845_ex107.htm"
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001459/g085845_424b5.htm"
         }
       ],
       "CRSP": [
@@ -908,10 +908,6 @@
       ],
       "DGS10": [
         {
-          "date": "2026-12-04",
-          "value": "5.01"
-        },
-        {
           "date": "2026-12-07",
           "value": "5.01"
         },
@@ -938,6 +934,10 @@
         {
           "date": "2026-12-15",
           "value": "4.84"
+        },
+        {
+          "date": "2026-12-16",
+          "value": "4.90"
         }
       ],
       "GDP": [
