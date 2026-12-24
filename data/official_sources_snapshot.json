@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T20:40:40.827083+00:00",
+  "updated_at": "2026-12-24T20:38:54.602630+00:00",
   "sec": {
     "status": "ok",
     "filings": {
@@ -668,6 +668,14 @@
         {
           "symbol": "IGC",
           "form": "8-K",
+          "date": "2026-12-23",
+          "accession": "0001185185-26-006222",
+          "title": "IGC • Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006222/igc8k122326.htm"
+        },
+        {
+          "symbol": "IGC",
+          "form": "8-K",
           "date": "2026-12-15",
           "accession": "0001185185-26-006052",
           "title": "IGC • Form 8-K",
@@ -720,14 +728,6 @@
           "accession": "0001185185-26-002808",
           "title": "IGC • Form 8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526002808/igc8k070626.htm"
-        },
-        {
-          "symbol": "IGC",
-          "form": "8-K",
-          "date": "2026-06-08",
-          "accession": "0001185185-26-002410",
-          "title": "IGC • Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526002410/igc8k060826.htm"
         }
       ],
       "SERV": [
@@ -908,10 +908,6 @@
       ],
       "DGS10": [
         {
-          "date": "2026-12-10",
-          "value": "4.93"
-        },
-        {
           "date": "2026-12-11",
           "value": "4.88"
         },
@@ -937,6 +933,10 @@
         },
         {
           "date": "2026-12-21",
+          "value": "5.02"
+        },
+        {
+          "date": "2026-12-22",
           "value": "5.02"
         }
       ],
