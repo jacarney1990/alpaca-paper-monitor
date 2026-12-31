@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T21:22:12.199706+00:00",
+  "updated_at": "2026-12-31T21:23:32.072697+00:00",
   "sec": {
     "status": "ok",
     "filings": {
@@ -668,6 +668,22 @@
         {
           "symbol": "IGC",
           "form": "8-K",
+          "date": "2026-12-31",
+          "accession": "0001185185-26-006337",
+          "title": "IGC • Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006337/igc8k123126.htm"
+        },
+        {
+          "symbol": "IGC",
+          "form": "S-3",
+          "date": "2026-12-31",
+          "accession": "0001185185-26-006336",
+          "title": "IGC • Form S-3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006336/igcs3122926.htm"
+        },
+        {
+          "symbol": "IGC",
+          "form": "8-K",
           "date": "2026-12-28",
           "accession": "0001185185-26-006235",
           "title": "IGC • Form 8-K",
@@ -712,22 +728,6 @@
           "accession": "0001185185-26-005237",
           "title": "IGC • Form 10-Q",
           "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526005237/igc10q093026.htm"
-        },
-        {
-          "symbol": "IGC",
-          "form": "10-Q",
-          "date": "2026-08-14",
-          "accession": "0001185185-26-003544",
-          "title": "IGC • Form 10-Q",
-          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526003544/igc10q063026.htm"
-        },
-        {
-          "symbol": "IGC",
-          "form": "8-K",
-          "date": "2026-07-14",
-          "accession": "0001185185-26-002922",
-          "title": "IGC • Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526002922/igc8k071326.htm"
         }
       ],
       "SERV": [
@@ -908,10 +908,6 @@
       ],
       "DGS10": [
         {
-          "date": "2026-12-17",
-          "value": "4.99"
-        },
-        {
           "date": "2026-12-18",
           "value": "4.98"
         },
@@ -938,6 +934,10 @@
         {
           "date": "2026-12-29",
           "value": "5.07"
+        },
+        {
+          "date": "2026-12-30",
+          "value": "5.06"
         }
       ],
       "GDP": [
